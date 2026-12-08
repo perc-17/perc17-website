@@ -9,7 +9,7 @@
   <meta property="og:description" content="Audio plugins, DSP tools, effects, and the PC-1 pocket composer.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://perc17.com">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231C1B19'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='600' fill='%23F7F5F0'%3E17%3C/text%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231C1B19'/%3E%3Ccircle cx='22' cy='22' r='6' fill='%23D94B1A'/%3E%3Ccircle cx='42' cy='22' r='6' fill='%23F7F5F0'/%3E%3Crect x='16' y='38' width='32' height='10' rx='5' fill='%23F7F5F0'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
@@ -18,7 +18,14 @@
 <body>
   <div class="shell">
     <header class="header">
-      <a class="wordmark" href="#top">perc17</a>
+      <a class="wordmark" href="#top" aria-label="perc17 home">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-dot brand-dot--accent"></span>
+          <span class="brand-dot"></span>
+          <span class="brand-bar"></span>
+        </span>
+        <span>perc17</span>
+      </a>
       <nav class="nav" aria-label="Projects">
         <a href="#dsplib">DSPlib</a>
         <a href="#eqplugin">EQPlugin</a>
