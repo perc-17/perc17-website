@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['perc17_3a_3adsp_0',['perc17::dsp',['../index.html',1,'']]]
+  ['supported_0',['Supported',['../index.html#autotoc_md4',1,'']]]
 ];

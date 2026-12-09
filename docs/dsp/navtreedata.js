@@ -24,7 +24,7 @@
 */
 var NAVTREE =
 [
-  [ "perc17::dsp", "index.html", [
+  [ "DSP", "index.html", [
     [ "Namespaces", "namespaces.html", [
       [ "Build", "index.html#autotoc_md1", null ],
       [ "Documentation", "index.html#autotoc_md2", null ],

@@ -10,7 +10,8 @@ var searchData=
   ['drive_7',['drive',['../classdsp_1_1SoftClipper.html#a5b8bbd3a0cd4f86aa1750305a91e084d',1,'dsp::SoftClipper']]],
   ['drywet_2ehpp_8',['DryWet.hpp',['../DryWet_8hpp.html',1,'']]],
   ['drywetmix_9',['dryWetMix',['../namespacedsp.html#a404d7fbac2ec75e8817d41dad36c6f9a',1,'dsp']]],
-  ['dsp_10',['dsp',['../namespacedsp.html',1,'']]],
-  ['dsp_3a_3afilter_11',['filter',['../namespacedsp_1_1filter.html',1,'dsp']]],
-  ['dsp_3a_3amath_12',['math',['../namespacedsp_1_1math.html',1,'dsp']]]
+  ['dsp_10',['DSP',['../index.html',1,'']]],
+  ['dsp_11',['dsp',['../namespacedsp.html',1,'']]],
+  ['dsp_3a_3afilter_12',['filter',['../namespacedsp_1_1filter.html',1,'dsp']]],
+  ['dsp_3a_3amath_13',['math',['../namespacedsp_1_1math.html',1,'dsp']]]
 ];

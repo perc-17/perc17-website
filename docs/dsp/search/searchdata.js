@@ -9,7 +9,7 @@ var indexSectionsWithContent =
   6: "b",
   7: "fw",
   8: "abhlnpst",
-  9: "abcdps"
+  9: "abcds"
 };
 
 var indexSectionNames =
