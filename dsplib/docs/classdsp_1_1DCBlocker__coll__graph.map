@@ -1,3 +1,0 @@
-<map id="dsp::DCBlocker&lt; Sample &gt;" name="dsp::DCBlocker&lt; Sample &gt;">
-<area shape="rect" id="Node000001" title="First&#45;order DC&#45;blocking highpass filter: y[n] = x[n] &#45; x[n&#45;1] + R * y[n&#45;1]." alt="" coords="5,5,193,279"/>
-</map>

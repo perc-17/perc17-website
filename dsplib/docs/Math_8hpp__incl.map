@@ -1,9 +1,0 @@
-<map id="include/dsp/util/Math.hpp" name="include/dsp/util/Math.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="52,5,238,33"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,81,90,109"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,33,78,74,75,70,125,34"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="114,81,176,109"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="147,32,147,66,142,64,143,36"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="200,81,279,109"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="163,31,213,71,208,72,161,36"/>
-</map>

@@ -1,5 +1,0 @@
-<map id="dsp::BiquadCoefficients" name="dsp::BiquadCoefficients">
-<area shape="rect" id="Node000001" title="Normalized biquad transfer&#45;function coefficients (a0 = 1)." alt="" coords="5,173,169,245"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="6,5,168,78"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,75,90,156,85,156,85,79"/>
-</map>

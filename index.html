@@ -27,8 +27,8 @@
         <span>perc17</span>
       </a>
       <nav class="nav" aria-label="Projects">
-        <a href="#dsplib">DSPlib</a>
-        <a href="#eqplugin">EQPlugin</a>
+        <a href="#dsp">DSP</a>
+        <a href="#eq">EQ</a>
         <a href="#bipolar">Bipolar</a>
         <a href="#pc1">PC-1</a>
         <a class="nav-gh" href="https://github.com/perc-17" target="_blank" rel="noopener">GitHub &#8599;</a>
@@ -41,39 +41,44 @@
         <p>Audio plugins, DSP tools, effects, and pocket hardware.</p>
       </section>
 
-      <!-- 1. DSPlib -->
-      <article class="project project--text" id="dsplib">
+      <!-- 1. perc17::dsp -->
+      <article class="project project--text" id="dsp">
         <div class="project-info">
           <div class="project-head">
-            <h2>DSPlib</h2>
+            <h2>perc17::dsp</h2>
             <span class="meta">DSP Library &middot; Ongoing</span>
           </div>
           <p class="project-desc">
             My own C++ DSP library that powers perc17 projects under the hood. Whenever a new plugin, pedal, or instrument needs a filter, analyzer, or effect, it gets built and added here.
           </p>
-          <a class="link" href="https://github.com/aaronstrachardt/DSPlib" target="_blank" rel="noopener">
-            GitHub &#8599;
-          </a>
+          <div class="project-links">
+            <a class="link" href="https://github.com/perc-17/dsp" target="_blank" rel="noopener">
+              GitHub &#8599;
+            </a>
+            <a class="link" href="docs/dsp/">
+              Docs &#8599;
+            </a>
+          </div>
         </div>
       </article>
 
-      <!-- 2. EQPlugin -->
-      <article class="project project--media" id="eqplugin">
+      <!-- 2. EQ -->
+      <article class="project project--media" id="eq">
         <div class="project-info">
           <div class="project-head">
-            <h2>EQPlugin</h2>
+            <h2>EQ</h2>
             <span class="meta">Plugin &amp; Standalone</span>
           </div>
           <p class="project-desc">
-            An eight-band parametric equalizer with a live spectrum analyzer, built on top of DSPlib as a CLAP plugin and standalone app.
+            An eight-band parametric equalizer with a live spectrum analyzer, built on top of perc17::dsp as a CLAP plugin and standalone app.
           </p>
-          <a class="link" href="https://github.com/aaronstrachardt/EQPlugin" target="_blank" rel="noopener">
+          <a class="link" href="https://github.com/perc-17/eq" target="_blank" rel="noopener">
             GitHub &#8599;
           </a>
         </div>
 
         <div class="project-media">
-          <div class="media-unit" data-type="video" data-src="assets/media/eqplugin-demo.mp4" data-poster="assets/media/eqplugin-ui-native.webp" data-caption="EQPlugin">
+          <div class="media-unit" data-type="video" data-src="assets/media/eqplugin-demo.mp4" data-poster="assets/media/eqplugin-ui-native.webp" data-caption="perc17 EQ">
             <div class="media-frame">
               <video
                 class="media-main"
@@ -83,7 +88,7 @@
                 loop
                 muted
                 playsinline
-                aria-label="EQPlugin demo video"
+                aria-label="perc17 EQ demo video"
               ></video>
             </div>
           </div>
@@ -98,7 +103,7 @@
             <span class="meta">FX Pedal &amp; Plugin &middot; Planned</span>
           </div>
           <p class="project-desc">
-            An upcoming effect built in two forms: a hardware FX pedal and a matching software plugin, both running the same core from DSPlib.
+            An upcoming effect built in two forms: a hardware FX pedal and a matching software plugin, both running the same core from perc17::dsp.
           </p>
         </div>
       </article>

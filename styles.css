@@ -215,6 +215,12 @@ button:focus-visible {
   margin-bottom: 0;
 }
 
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
 .link {
   display: inline-block;
   font-size: 14.5px;
