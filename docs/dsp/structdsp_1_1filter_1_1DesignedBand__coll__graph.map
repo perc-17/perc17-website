@@ -1,0 +1,9 @@
+<map id="dsp::filter::DesignedBand" name="dsp::filter::DesignedBand">
+<area shape="rect" id="Node000001" title="Cascaded biquad stages. Only the first stageCount entries are valid." alt="" coords="54,464,228,536"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,318,277,391"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,388,144,447,139,446,140,392"/>
+<area shape="rect" id="Node000003" href="$structdsp_1_1BiquadCoefficients.html" title="Normalized biquad transfer&#45;function coefficients (a0 = 1)." alt="" coords="59,173,223,245"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="142,243,144,302,139,301,140,248"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="60,5,222,78"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="142,75,144,156,139,156,141,80"/>
+</map>
