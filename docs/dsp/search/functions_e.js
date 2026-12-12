@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['waveform_0',['waveform',['../classdsp_1_1LFO.html#a72999847a64ef034d8cea418f4d468aa',1,'dsp::LFO']]]
+  ['target_0',['target',['../classdsp_1_1OnePole.html#ad4eaab507f1290d4743f871e92a3ac15',1,'dsp::OnePole']]]
 ];

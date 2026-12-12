@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['dbgain_0',['dbGain',['../structdsp_1_1EQBand.html#a1c1fea63b9ad5da32b7c25faec1d9720',1,'dsp::EQBand']]]
+  ['channelcount_0',['channelCount',['../classdsp_1_1FDNReverb.html#a7b91ad65cf3db3751c12983a052295e2',1,'dsp::FDNReverb']]]
 ];

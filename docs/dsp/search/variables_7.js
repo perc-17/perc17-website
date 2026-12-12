@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['q_0',['q',['../structdsp_1_1EQBand.html#afd7ff95b8b1176471f92b15893f69c14',1,'dsp::EQBand']]]
+  ['order_0',['order',['../structdsp_1_1EQBand.html#ad00c631ff9d531df3c4c5708450539ca',1,'dsp::EQBand']]]
 ];

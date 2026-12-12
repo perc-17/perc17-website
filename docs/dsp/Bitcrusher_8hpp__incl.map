@@ -1,0 +1,15 @@
+<map id="include/dsp/distortion/Bitcrusher.hpp" name="include/dsp/distortion/Bitcrusher.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="203,5,364,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,90,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="222,53,100,95,98,90,220,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="113,98,182,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="250,50,183,92,181,87,245,51"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="206,98,268,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="274,49,254,86,250,82,269,52"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="292,98,371,126"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="297,48,319,85,314,83,295,53"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="396,98,465,126"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="323,48,396,90,391,90,322,53"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="489,98,542,126"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="346,48,478,96,472,97,345,53"/>
+</map>

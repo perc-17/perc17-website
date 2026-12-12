@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['lfo_0',['LFO',['../classdsp_1_1LFO.html',1,'dsp']]]
+  ['fdnreverb_0',['FDNReverb',['../classdsp_1_1FDNReverb.html',1,'dsp']]],
+  ['filterchain_1',['FilterChain',['../classdsp_1_1FilterChain.html',1,'dsp']]]
 ];

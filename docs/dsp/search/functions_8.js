@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['magnitudedb_0',['magnitudeDb',['../classdsp_1_1ParametricEQ.html#abd930521b19b530486c87f9bd75b75d0',1,'dsp::ParametricEQ']]]
+  ['lfo_0',['LFO',['../classdsp_1_1LFO.html#a390587958038925a2fd967b3ae3bd602',1,'dsp::LFO']]]
 ];

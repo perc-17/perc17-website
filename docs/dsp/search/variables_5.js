@@ -1,6 +1,22 @@
 var searchData=
 [
-  ['noisefloordb_0',['noiseFloorDb',['../classdsp_1_1SpectrumAnalyzer.html#a6fd3a0b26bc158ed7d4332994d127591',1,'dsp::SpectrumAnalyzer']]],
-  ['numbands_1',['numBands',['../classdsp_1_1ParametricEQ.html#ad94e03f8c6170b7c0406be9c38e234cc',1,'dsp::ParametricEQ']]],
-  ['numbins_2',['numBins',['../classdsp_1_1SpectrumAnalyzer.html#ac6eeab6d27d9b45ae7372c6df47b614a',1,'dsp::SpectrumAnalyzer']]]
+  ['maxallpasssize_0',['maxAllpassSize',['../classdsp_1_1FDNReverb.html#a4fa29e37d2bd4f3d90e88351e0357aa5',1,'dsp::FDNReverb']]],
+  ['maxdecayseconds_1',['maxDecaySeconds',['../classdsp_1_1FDNReverb.html#a3700228c6a9bde1270f6126256776cb1',1,'dsp::FDNReverb']]],
+  ['maxdelay_2',['maxDelay',['../classdsp_1_1DelayLine.html#ae92b1242850a9fc0e77c3f058494bef4',1,'dsp::DelayLine::maxDelay'],['../classdsp_1_1Allpass.html#aea0855152396f8e1b3aec83ea5c7b183',1,'dsp::Allpass::maxDelay']]],
+  ['maxdelaysize_3',['maxDelaySize',['../classdsp_1_1FDNReverb.html#a9a35e88fb4c078752a82772c8807f25e',1,'dsp::FDNReverb']]],
+  ['maxdiffusion_4',['maxDiffusion',['../classdsp_1_1FDNReverb.html#ac872cb75b02c501602eca34011fd88c1',1,'dsp::FDNReverb']]],
+  ['maxgain_5',['maxGain',['../classdsp_1_1Allpass.html#ac9c0eb5046c745823bceb184283530a4',1,'dsp::Allpass']]],
+  ['maxhermitedelay_6',['maxHermiteDelay',['../classdsp_1_1DelayLine.html#a0f9b0f22f258cb96652a36d3958c8bd9',1,'dsp::DelayLine']]],
+  ['maxhysteresis_7',['maxHysteresis',['../classdsp_1_1SteppedClock.html#a54d71e9ab782ce8037b1bbc1dd2251cd',1,'dsp::SteppedClock']]],
+  ['maxmodratehz_8',['maxModRateHz',['../classdsp_1_1FDNReverb.html#af72d7c115cbe24431315347b589a4c35',1,'dsp::FDNReverb']]],
+  ['maxstagesperband_9',['maxStagesPerBand',['../classdsp_1_1ParametricEQ.html#aeb00de2e3dfee7d3158ffc1e6a9798c1',1,'dsp::ParametricEQ']]],
+  ['mindampinghz_10',['minDampingHz',['../classdsp_1_1FDNReverb.html#a3f535989926cbdf5eb9facdae8a54c6f',1,'dsp::FDNReverb']]],
+  ['mindecayseconds_11',['minDecaySeconds',['../classdsp_1_1FDNReverb.html#a36bc69c5c6f2087a98ef2ab6f89a7ff3',1,'dsp::FDNReverb']]],
+  ['mindelay_12',['minDelay',['../classdsp_1_1Allpass.html#ae973359a1cbd3bac032a36ebd898cde0',1,'dsp::Allpass']]],
+  ['mindiffusion_13',['minDiffusion',['../classdsp_1_1FDNReverb.html#a416b6db7f03657b5a361c2e5f5241bca',1,'dsp::FDNReverb']]],
+  ['mindownsamplefactor_14',['minDownsampleFactor',['../classdsp_1_1Bitcrusher.html#aa225ff53c10c449d681dfefb7c78fb07',1,'dsp::Bitcrusher']]],
+  ['minhermitedelay_15',['minHermiteDelay',['../classdsp_1_1DelayLine.html#a88115073b18c10e6aa6dca0458636c44',1,'dsp::DelayLine::minHermiteDelay'],['../classdsp_1_1SpanDelayLine.html#ad7ee357090c6198bfb78cc269930c61b',1,'dsp::SpanDelayLine::minHermiteDelay']]],
+  ['minmodratehz_16',['minModRateHz',['../classdsp_1_1FDNReverb.html#ae7d8164d512b300b9c5f97b6eec89d77',1,'dsp::FDNReverb']]],
+  ['minsize_17',['minSize',['../classdsp_1_1SpanDelayLine.html#a2e271b8275516c3cf1c943ca5fd9ce30',1,'dsp::SpanDelayLine']]],
+  ['minwindowlength_18',['minWindowLength',['../classdsp_1_1WindowedReader.html#a4de1e94a2d63fb5191bfc26bf855c389',1,'dsp::WindowedReader']]]
 ];

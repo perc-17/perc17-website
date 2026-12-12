@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['type_0',['type',['../structdsp_1_1EQBand.html#aeeae4cf07a09b66ba971e5f0d2eb9fd2',1,'dsp::EQBand']]]
+  ['rates_0',['rates',['../classdsp_1_1SteppedClock.html#a55772faf4c2b62780a236e76fa2e6022',1,'dsp::SteppedClock']]]
 ];

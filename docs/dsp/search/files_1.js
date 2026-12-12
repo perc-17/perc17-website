@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['dcblocker_2ehpp_0',['DCBlocker.hpp',['../DCBlocker_8hpp.html',1,'']]],
-  ['drywet_2ehpp_1',['DryWet.hpp',['../DryWet_8hpp.html',1,'']]]
+  ['biquad_2ehpp_0',['Biquad.hpp',['../Biquad_8hpp.html',1,'']]],
+  ['bitcrusher_2ehpp_1',['Bitcrusher.hpp',['../Bitcrusher_8hpp.html',1,'']]]
 ];

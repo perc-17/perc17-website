@@ -1,0 +1,27 @@
+var NAVTREEINDEX2 =
+{
+"structdsp_1_1EQBand.html#aaa35745a03fc05e92d8fbdd494fc8a73":[0,4,0,7,0],
+"structdsp_1_1EQBand.html#aaa35745a03fc05e92d8fbdd494fc8a73":[1,0,0,6,0],
+"structdsp_1_1EQBand.html#acf25d2244527b390fb57b6f1f4e0f5db":[0,4,0,7,2],
+"structdsp_1_1EQBand.html#acf25d2244527b390fb57b6f1f4e0f5db":[1,0,0,6,2],
+"structdsp_1_1EQBand.html#ad00c631ff9d531df3c4c5708450539ca":[0,4,0,7,3],
+"structdsp_1_1EQBand.html#ad00c631ff9d531df3c4c5708450539ca":[1,0,0,6,3],
+"structdsp_1_1EQBand.html#aeeae4cf07a09b66ba971e5f0d2eb9fd2":[0,4,0,7,5],
+"structdsp_1_1EQBand.html#aeeae4cf07a09b66ba971e5f0d2eb9fd2":[1,0,0,6,5],
+"structdsp_1_1EQBand.html#afd7ff95b8b1176471f92b15893f69c14":[0,4,0,7,4],
+"structdsp_1_1EQBand.html#afd7ff95b8b1176471f92b15893f69c14":[1,0,0,6,4],
+"structdsp_1_1filter_1_1BiquadCoefficients.html":[0,4,0,0,1],
+"structdsp_1_1filter_1_1BiquadCoefficients.html":[1,0,0,0,1],
+"structdsp_1_1filter_1_1BiquadCoefficients.html#a04009e794411c8b708acbdb0191085fa":[0,4,0,0,1,1],
+"structdsp_1_1filter_1_1BiquadCoefficients.html#a04009e794411c8b708acbdb0191085fa":[1,0,0,0,1,1],
+"structdsp_1_1filter_1_1BiquadCoefficients.html#ac0c23754a32de24b5561445234d4d76c":[0,4,0,0,1,0],
+"structdsp_1_1filter_1_1BiquadCoefficients.html#ac0c23754a32de24b5561445234d4d76c":[1,0,0,0,1,0],
+"structdsp_1_1filter_1_1DesignedBand.html":[0,4,0,0,0],
+"structdsp_1_1filter_1_1DesignedBand.html":[1,0,0,0,0],
+"structdsp_1_1filter_1_1DesignedBand.html#a188e0a25a47577d302635f3bf1eb20ae":[0,4,0,0,0,1],
+"structdsp_1_1filter_1_1DesignedBand.html#a188e0a25a47577d302635f3bf1eb20ae":[1,0,0,0,0,1],
+"structdsp_1_1filter_1_1DesignedBand.html#a9a0892be65399918625c4405f231d163":[0,4,0,0,0,2],
+"structdsp_1_1filter_1_1DesignedBand.html#a9a0892be65399918625c4405f231d163":[1,0,0,0,0,2],
+"structdsp_1_1filter_1_1DesignedBand.html#abe9d66e02bbe8bc54457c21fbe1d4e60":[0,4,0,0,0,0],
+"structdsp_1_1filter_1_1DesignedBand.html#abe9d66e02bbe8bc54457c21fbe1d4e60":[1,0,0,0,0,0]
+};

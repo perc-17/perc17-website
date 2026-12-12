@@ -1,0 +1,3 @@
+<map id="dsp::DelayLine&lt; Size, Sample &gt;" name="dsp::DelayLine&lt; Size, Sample &gt;">
+<area shape="rect" id="Node000001" title="Fixed&#45;size, power&#45;of&#45;two ring&#45;buffer delay line with 4&#45;point Hermite interpolation." alt="" coords="5,5,158,251"/>
+</map>

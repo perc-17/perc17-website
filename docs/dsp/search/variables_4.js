@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['maxstagesperband_0',['maxStagesPerBand',['../classdsp_1_1ParametricEQ.html#aeb00de2e3dfee7d3158ffc1e6a9798c1',1,'dsp::ParametricEQ']]]
+  ['fftsize_0',['fftSize',['../classdsp_1_1SpectrumAnalyzer.html#a198fd7934443253ca0f57f23e39d4ec4',1,'dsp::SpectrumAnalyzer']]],
+  ['frequencyhz_1',['frequencyHz',['../structdsp_1_1EQBand.html#acf25d2244527b390fb57b6f1f4e0f5db',1,'dsp::EQBand']]]
 ];

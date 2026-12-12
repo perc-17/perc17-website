@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['biquad_2ehpp_0',['Biquad.hpp',['../Biquad_8hpp.html',1,'']]]
+  ['allpass_2ehpp_0',['Allpass.hpp',['../Allpass_8hpp.html',1,'']]]
 ];

@@ -1,0 +1,5 @@
+<map id="dsp::SteppedClock&lt; Sample &gt;" name="dsp::SteppedClock&lt; Sample &gt;">
+<area shape="rect" id="Node000001" title="Fractional stepped sample&#45;rate clock with hysteresis&#45;quantized rate selection." alt="" coords="5,168,147,547"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="16,5,137,95"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="77,92,79,151,74,151,76,97"/>
+</map>

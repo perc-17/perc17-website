@@ -1,22 +1,7 @@
 var searchData=
 [
-  ['samplerate_0',['sampleRate',['../classdsp_1_1ParametricEQ.html#a81e65876058144100d9cc7ecb2c06231',1,'dsp::ParametricEQ::sampleRate()'],['../classdsp_1_1DCBlocker.html#a8d0837be375fde0bd36646983dfbeb31',1,'dsp::DCBlocker::sampleRate()'],['../classdsp_1_1LFO.html#a8bdc934263727f2c7c3ef4a93b6e6a17',1,'dsp::LFO::sampleRate()']]],
-  ['setband_1',['setBand',['../classdsp_1_1ParametricEQ.html#a4187578a4cb70080969c447d590ea41e',1,'dsp::ParametricEQ']]],
-  ['setcoeff_2',['setCoeff',['../classdsp_1_1OnePole.html#a444e4fbebf3bb45462f54e6d2b4c0ee2',1,'dsp::OnePole']]],
-  ['setcoefficients_3',['setCoefficients',['../classdsp_1_1Biquad.html#a011089bff3b411f3d0c50ddb4f32089b',1,'dsp::Biquad::setCoefficients(std::array&lt; Sample, 3 &gt; b, std::array&lt; Sample, 3 &gt; a) noexcept'],['../classdsp_1_1Biquad.html#aa5cd500e963d94c6f50a865bcb3a2489',1,'dsp::Biquad::setCoefficients(const BiquadCoefficients &amp;coeffs) noexcept'],['../classdsp_1_1FilterChain.html#a6116c36e99ec91243df224cdc68b8836',1,'dsp::FilterChain::setCoefficients(std::size_t index, std::array&lt; Sample, 3 &gt; b, std::array&lt; Sample, 3 &gt; a)'],['../classdsp_1_1FilterChain.html#a7d08b5c0e0b2b57ef1777b6639858df0',1,'dsp::FilterChain::setCoefficients(std::size_t index, const BiquadCoefficients &amp;coeffs)']]],
-  ['setcutoff_4',['setCutoff',['../classdsp_1_1DCBlocker.html#af326e898c5cd8f856e881f7863ab1bf8',1,'dsp::DCBlocker']]],
-  ['setdrive_5',['setDrive',['../classdsp_1_1SoftClipper.html#aa9fb4e0e646d7d7d334bcec137546bd2',1,'dsp::SoftClipper']]],
-  ['setfrequency_6',['setFrequency',['../classdsp_1_1LFO.html#a59efac8c289344aee09ed21a37ba68a0',1,'dsp::LFO']]],
-  ['setphase_7',['setPhase',['../classdsp_1_1LFO.html#a429ce925abee4293fa214a7941fb6889',1,'dsp::LFO']]],
-  ['setsmoothingtime_8',['setSmoothingTime',['../classdsp_1_1ParametricEQ.html#a278c44a5ef169ea66126a1f8f229859f',1,'dsp::ParametricEQ']]],
-  ['settarget_9',['setTarget',['../classdsp_1_1OnePole.html#a297fc4c862fc27ebb697af6329cba903',1,'dsp::OnePole']]],
-  ['settime_10',['setTime',['../classdsp_1_1OnePole.html#a6a05ea6a4044f10fa1ad04509bae8038',1,'dsp::OnePole']]],
-  ['setwaveform_11',['setWaveform',['../classdsp_1_1LFO.html#af9afa11c95ff129ceda8625e646629be',1,'dsp::LFO']]],
-  ['size_12',['size',['../classdsp_1_1FilterChain.html#a16df9b58d7c7069a58238dc8e5ad6943',1,'dsp::FilterChain']]],
-  ['smoothingtime_13',['smoothingTime',['../classdsp_1_1ParametricEQ.html#ac20baab9f12b9b1fa234ca60ffd6647f',1,'dsp::ParametricEQ']]],
-  ['snap_14',['snap',['../classdsp_1_1OnePole.html#a233ae3061b3b3c0f2b649bbbd50acbe8',1,'dsp::OnePole']]],
-  ['snaptotarget_15',['snapToTarget',['../classdsp_1_1OnePole.html#a4b1a3133055ad37814f211179309e13b',1,'dsp::OnePole']]],
-  ['softclipper_16',['SoftClipper',['../classdsp_1_1SoftClipper.html#a8f6896b4c99428a6d84ef199113c2c4c',1,'dsp::SoftClipper']]],
-  ['span_17',['span',['../structdsp_1_1filter_1_1DesignedBand.html#abe9d66e02bbe8bc54457c21fbe1d4e60',1,'dsp::filter::DesignedBand']]],
-  ['spectrumanalyzer_18',['SpectrumAnalyzer',['../classdsp_1_1SpectrumAnalyzer.html#a7a83d61e12243fb5b7ee16012a88055e',1,'dsp::SpectrumAnalyzer']]]
+  ['rate_0',['rate',['../classdsp_1_1SteppedClock.html#aa2e9ed7e494f816191a8742a61a3783b',1,'dsp::SteppedClock']]],
+  ['read_1',['read',['../classdsp_1_1DelayLine.html#a01c6ebf95964c6617f282669e434c145',1,'dsp::DelayLine::read()'],['../classdsp_1_1SpanDelayLine.html#af424102e387c993ffa3f88446b9b63fe',1,'dsp::SpanDelayLine::read()'],['../classdsp_1_1WindowedReader.html#acfb636fa02e581ff6a35ba6a95d62b12',1,'dsp::WindowedReader::read()']]],
+  ['readoutput_2',['readOutput',['../classdsp_1_1SteppedClock.html#aeabe0f521e024c3b20e348b07d000c16',1,'dsp::SteppedClock']]],
+  ['reset_3',['reset',['../classdsp_1_1DelayLine.html#ad70e12b4be963e8ee725be3649b5d83e',1,'dsp::DelayLine::reset()'],['../classdsp_1_1SpanDelayLine.html#aa0ac4a5bc24299adcaca8325ae8d4425',1,'dsp::SpanDelayLine::reset()'],['../classdsp_1_1WindowedReader.html#a3bd3d58f8896a92b556c44d7632aff4e',1,'dsp::WindowedReader::reset()'],['../classdsp_1_1Bitcrusher.html#a89ba6beacda18e7322806cc21988b321',1,'dsp::Bitcrusher::reset()'],['../classdsp_1_1ParametricEQ.html#aa9a812c2e2446b17bd25b92364013faa',1,'dsp::ParametricEQ::reset()'],['../classdsp_1_1Allpass.html#a2cc5000ea19a4ee465c6d2cc67728b89',1,'dsp::Allpass::reset()'],['../classdsp_1_1Biquad.html#a09901ef90b3cbc53361af7d8eaf320e3',1,'dsp::Biquad::reset()'],['../classdsp_1_1DCBlocker.html#afea1b0d2bddcaa13c904884ef7b482f2',1,'dsp::DCBlocker::reset()'],['../classdsp_1_1FilterChain.html#a04f52570385e1017f038b4f6d1c89209',1,'dsp::FilterChain::reset()'],['../classdsp_1_1LFO.html#ab012327c1cf9f132b2131119355947f2',1,'dsp::LFO::reset()'],['../classdsp_1_1FDNReverb.html#ad7b070966e219116a2bfa58d13f391af',1,'dsp::FDNReverb::reset()'],['../classdsp_1_1OnePole.html#a6499a1c5c20351687971c8d3d079f980',1,'dsp::OnePole::reset()'],['../classdsp_1_1SpectrumAnalyzer.html#a984d5d1d87a06f872c8c235c8a1966ea',1,'dsp::SpectrumAnalyzer::reset()'],['../classdsp_1_1SteppedClock.html#a443290bcf348b8d647c523eb2d565a0e',1,'dsp::SteppedClock::reset()']]]
 ];

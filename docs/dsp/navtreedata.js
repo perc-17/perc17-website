@@ -43,7 +43,7 @@ var NAVTREE =
       [ "Class List", "annotated.html", "annotated_dup" ],
       [ "Class Index", "classes.html", null ],
       [ "Class Members", "functions.html", [
-        [ "All", "functions.html", null ],
+        [ "All", "functions.html", "functions_dup" ],
         [ "Functions", "functions_func.html", null ],
         [ "Variables", "functions_vars.html", null ],
         [ "Typedefs", "functions_type.html", null ],
@@ -58,8 +58,9 @@ var NAVTREE =
 
 var NAVTREEINDEX =
 [
-"Biquad_8hpp.html",
-"namespacedsp_1_1filter.html#add444baf808c25d868fff1ae10ff16f0"
+"Allpass_8hpp.html",
+"classdsp_1_1OnePole.html#a6499a1c5c20351687971c8d3d079f980",
+"structdsp_1_1EQBand.html#aaa35745a03fc05e92d8fbdd494fc8a73"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

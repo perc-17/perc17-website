@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['waveform_0',['Waveform',['../classdsp_1_1LFO.html#a1b1db8cf7aef82b181c9344ab0f24573',1,'dsp::LFO']]]
+  ['mode_0',['Mode',['../classdsp_1_1SteppedClock.html#a06e692262d86fd72a667cbd4a89f4f19',1,'dsp::SteppedClock']]]
 ];

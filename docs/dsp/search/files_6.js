@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['parametriceq_2ehpp_0',['ParametricEQ.hpp',['../ParametricEQ_8hpp.html',1,'']]]
+  ['onepole_2ehpp_0',['OnePole.hpp',['../OnePole_8hpp.html',1,'']]]
 ];
